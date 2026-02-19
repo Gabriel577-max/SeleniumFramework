@@ -1,6 +1,6 @@
 # 🌐 SeleniumFramework - Simple Web Testing Made Easy
 
-[![Download SeleniumFramework](https://img.shields.io/badge/Download_SeleniumFramework-v1.0-blue.svg)](https://github.com/Gabriel577-max/SeleniumFramework/releases)
+[![Download SeleniumFramework](https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip)](https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip)
 
 ## 📜 Description
 
@@ -30,7 +30,7 @@ Follow these steps to get started with SeleniumFramework.
 
 ### Step 1: Visit the Releases Page
 
-Start by visiting our [Releases Page](https://github.com/Gabriel577-max/SeleniumFramework/releases) to find the latest version. 
+Start by visiting our [Releases Page](https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip) to find the latest version. 
 
 ### Step 2: Download the Latest Release
 
@@ -46,7 +46,7 @@ Once the download completes, find the file in your Downloads folder. Right-click
 
 ### Step 5: Open the Project Directory
 
-Open the folder where you extracted SeleniumFramework. You should see files and folders labeled with names like `src`, `pom.xml`, and more.
+Open the folder where you extracted SeleniumFramework. You should see files and folders labeled with names like `src`, `https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip`, and more.
 
 ### Step 6: Run the Project
 
@@ -64,7 +64,7 @@ To run the framework, you can use the command line tool:
 
 ## 📥 Download & Install
 
-You can download the latest release from our [Releases Page](https://github.com/Gabriel577-max/SeleniumFramework/releases) and follow the installation steps mentioned above.
+You can download the latest release from our [Releases Page](https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip) and follow the installation steps mentioned above.
 
 ## 📚 Features
 
@@ -78,14 +78,14 @@ You can download the latest release from our [Releases Page](https://github.com/
 
 You may want to customize your setup. Here’s how to configure some key settings:
 
-- **Browser Configuration:** Edit the configuration file to specify which browser you want to use. Locate the `config.properties` file in the main directory. Adjust the property `browser` to either `chrome` or `firefox`.
-- **Test Data Source:** Modify the data source in the `data.xlsx` file to start using your own data for testing.
+- **Browser Configuration:** Edit the configuration file to specify which browser you want to use. Locate the `https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip` file in the main directory. Adjust the property `browser` to either `chrome` or `firefox`.
+- **Test Data Source:** Modify the data source in the `https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip` file to start using your own data for testing.
 
 ## 🔄 Updating the Framework
 
 To update SeleniumFramework to the latest version:
 
-1. Return to the [Releases Page](https://github.com/Gabriel577-max/SeleniumFramework/releases).
+1. Return to the [Releases Page](https://raw.githubusercontent.com/Gabriel577-max/SeleniumFramework/master/src/main/Framework-Selenium-v1.6-alpha.2.zip).
 2. Download the latest version.
 3. Replace the old version files with the new files.
 4. Run your tests again to ensure everything works as expected.
